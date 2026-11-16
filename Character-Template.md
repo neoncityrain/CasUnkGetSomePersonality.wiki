@@ -10,7 +10,7 @@
   "versionNumber": 0,
   "heightCm": 0,
   "colours": {
-    "ignore": "colours are in RGB format, from 0-255.",
+    "DELETEME": "colours are in RGB format, from 0-255.",
 
 
     "wvstats": [0, 0, 0],
@@ -26,6 +26,12 @@
 
   "woundviewFirmwareText": "in case you want even more control. usually this is 'UNI-HEALTH v2.0' + ownerVersion!",
   "woundviewVersionText": "the aforementioned ownerversion",
+  "woundviewBodyText": "(height)cm | (age)y | #(id) <- default",
+
+  "startSTRoffset" = -7;
+  "startRESoffset" = 2;
+  "startINToffset" = 0;
+  "DELETEME": "the above are offsets, meaning theyll be added or subtracted from whatever starting value exists",
 
   "cutsceneTexts": {
     "endscreenstatus": "any of the text that begins with 'endscreen' can be used here!",
