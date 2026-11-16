@@ -1,4 +1,5 @@
 ```{
+{
   "codeName": "your name to be used in the code. be sure these dont overlap, or there may be issues.",
   "name": "what you call yourself",
   "displayName": "the name to display on the woundview screen",
@@ -28,9 +29,9 @@
   "woundviewVersionText": "the aforementioned ownerversion",
   "woundviewBodyText": "(height)cm | (age)y | #(id) <- default",
 
-  "startSTRoffset" = -7;
-  "startRESoffset" = 2;
-  "startINToffset" = 0;
+  "startSTRoffset": -7,
+  "startRESoffset": 2,
+  "startINToffset": 0,
   "DELETEME": "the above are offsets, meaning theyll be added or subtracted from whatever starting value exists",
 
   "cutsceneTexts": {
