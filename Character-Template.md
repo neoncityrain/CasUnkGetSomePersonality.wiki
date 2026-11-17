@@ -19,6 +19,8 @@
     "wvcrit": [0, 0, 0],
 
     "text": [0, 0, 0],
+    "thoughts": [0, 0, 0],
+
     "primary": [0, 0, 0],
     "secondary": [0, 0, 0],
     "tert": [0, 0, 0],
@@ -28,6 +30,7 @@
   "woundviewFirmwareText": "in case you want even more control. usually this is 'UNI-HEALTH v2.0' + ownerVersion!",
   "woundviewVersionText": "the aforementioned ownerversion",
   "woundviewBodyText": "(height)cm | (age)y | #(id) <- default",
+  "endStatsID": "the text that can replace the 'id' portion of the death screen",
 
   "startSTRoffset": -7,
   "startRESoffset": 2,
