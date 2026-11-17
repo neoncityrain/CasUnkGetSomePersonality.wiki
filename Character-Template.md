@@ -27,8 +27,8 @@
     "blood": [0, 0, 0]
   },
 
-  "woundviewFirmwareText": "in case you want even more control. usually this is 'UNI-HEALTH v2.0' + ownerVersion!",
-  "woundviewVersionText": "the aforementioned ownerversion",
+  "woundviewFirmwareText": "For whatever reason, this is the 'v2.0' + ownerVersion part of the text. I don't think it's used, but I'm not sure.",
+  "woundviewVersionText": "in case you want even more control. usually this is 'UNI-HEALTH v2.0' + ownerVersion!",
   "woundviewBodyText": "(height)cm | (age)y | #(id) <- default",
   "endStatsID": "the text that can replace the 'id' portion of the death screen",
 
