@@ -53,12 +53,12 @@
   },
 
   "items":{
-    "itemname": "",
-    "itemdsc": ""
+    "itemname": "WORK IN PROGRESS!",
+    "itemdsc": "these do nothing yet, but will in the future."
   },
   "buildings":{
-    "buildingname": "",
-    "buildingdsc": ""
+    "buildingname": "WORK IN PROGRESS!",
+    "buildingdsc": "as above, so below."
   },
   "moodles": {
     "moodlecodename": "moodle readable name",
@@ -140,22 +140,25 @@
       "your skin is damaged, revealing the flesh beneath.", "can use <limb>"
     ],
     "sad": [
-      ""
+      "feeling a bit down, but nothing too serious", "probably looking a lil mopey"
     ],
     "gloomy": [
-      ""
+      "its like the joy has been sucked out of the air", "something is wrong, but you cant figure out a good angle to grapple with all this"
     ],
     "depressed": [
-      ""
+      "starting to consider death as an alternative.", "its like someone replaced you with a monster that wears your face"
     ],
     "miserable": [
-      ""
+      "nothing is worth this. this is the limit of your sanity"
+    ],
+    "selfharm-regulated": [
+      "for when self-harm brings you back to a neutral-positive mood.","generally used for the selfdestructive trait"
     ],
     "selfharm": [
-      ""
+      "for when self-harming while upset, and remaining upset"
     ],
     "angeronitem": [
-      ""
+      "beating the shit out of a plush toy", "what did they ever do to you"
     ],
     "suicide": [
       ""
