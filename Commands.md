@@ -23,11 +23,11 @@ If no player exists, it is queued to the run settings.
 Changes the display name, AKA the name that the player is referred to in their own chip interface.
 If no player exists, it is queued to the run settings.
 
-#gsp-addtrait
+# gsp-addtrait
 Assigns a trait to the player. It should be noted that some traits can affect the player in ways that can make the game more or less difficult, as well as can remove body parts.
 If no player exists, it is queued to the run settings. Traits are unique in that the player can have many at once.
 
-#gsp-deletetrait
+# gsp-deletetrait
 Removes a trait from the player. This will not recover any connected injuries, if applicable, only removing the flag that tells the code they are present.
 If no player exists, it is queued to the run settings. Traits are unique in that the player can have many at once.
 
