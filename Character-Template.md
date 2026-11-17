@@ -3,7 +3,7 @@
   "codeName": "your name to be used in the code. be sure these dont overlap, or there may be issues.",
   "name": "what you call yourself",
   "displayName": "the name to display on the woundview screen",
-  "personality": "personality type. 'template' if you want it to NEVER pull from a personality, blank to have it randomize.",
+  "personality": "personality type. 'template' to NEVER pull from a personality, blank to randomize.",
   "personalitySubtypes": { "not implemented": "ignore this for now!" },
   "bodyTraits": ["traits that should be auto-added"],
   "id": 0,
@@ -11,9 +11,6 @@
   "versionNumber": 0,
   "heightCm": 0,
   "colours": {
-    "DELETEME": "colours are in RGB format, from 0-255.",
-
-
     "wvstats": [0, 0, 0],
     "wvback": [0, 0, 0],
     "wvcrit": [0, 0, 0],
@@ -26,6 +23,7 @@
     "tert": [0, 0, 0],
     "blood": [0, 0, 0]
   },
+  "ABOUTCOLOURS": "colours are in RGB format, from 0-255.",
 
   "woundviewFirmwareText": "For whatever reason, this is the 'v2.0' + ownerVersion part of the text. I don't think it's used, but I'm not sure.",
   "woundviewVersionText": "in case you want even more control. usually this is 'UNI-HEALTH v2.0' + ownerVersion!",
